@@ -5,7 +5,7 @@ State of Review:
 
 | Instrument | Cardinality | Metadata | Previews/Thumbnails |
 |------------|-------------|----------|---------------------|
-| MegaPrime  | Unchanged  | External review complete, bandpass name values fixed. | External review complete - awaiting review of the square zoom previews. |
+| MegaPrime  | Unchanged  | External review complete, bandpass name values fixed. Issues:https://github.com/opencadc/caom2tools/issues/127 | External review complete - awaiting review of the square zoom previews. |
 | WIRCam     | Awaiting external review | Awaiting external review | Awaiting external review |
 | SPIRou     | Awaiting SF review | Awaiting SF review | Awaiting algorithms from SF |
 | SITELLE    | Awaiting SF guidance on two-detector hdu mapping (WCS Cardinality correctness) | Awaiting SF review | Awaiting SF review |
